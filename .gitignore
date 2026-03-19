@@ -1,0 +1,27 @@
+# Compiled executables and object files
+/target/
+**/*.rs.bk
+*.rs.bk
+
+# Cargo build artifacts
+**/target/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency directories (if you’re not using Cargo’s built-in vendor feature)
+/vendor/
+
+# Environment files
+.env
+
+# Logs and databases
+*.log
+*.sqlite
+
+# OS-generated files
+.DS_Store
+Thumbs.db
